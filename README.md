@@ -1,29 +1,34 @@
 # Hi, I'm Zach 👋
-I'm passionate about AI, machine learning, and data science. I thrive on learning and sharing new technologies.
+Passionate about AI, machine learning, and data science, I thrive on learning and sharing new technologies.
 
-Right now, I'm at Neo4j, where I get to work on cool projects with GenAI and graph databases. Whether it's developing coded examples, creating demo apps, writing blogs, supporting sales & solutions, or delivering technical presentations, I love sharing knowledge and helping others leverage these tools.
+I work at Neo4j, where I have the privilege of contributing to amazing AI and Knowledge Graph projects. Whether it's developing coded examples, creating demo apps, writing blogs, supporting sales & solutions, or delivering technical presentations, I love sharing knowledge and helping others leverage emerging technology.
 
-Off the clock, you'll find me tinkering with new projects, staying updated on the latest AI trends, or trying to stay young by lifting progressively heavier things (powerlifting). Feel free to check out my projects below or connect with me if you want to chat!
+Off the clock, you'll find me tinkering with new projects or trying to stay young by lifting progressively heavier things (powerlifting). Feel free to check out my projects below or connect with me if you want to chat!
 
 ## Technical Project Highlights
 
 ### AI, Agents, and Retrieval
 
+#### Presentations & Demos
+- __Why use Knowledge Graphs for Agentic AI?__: [8-minute demo](https://youtu.be/7_uAojo6y3Q?si=PVZCrmYUe87lyh_1)
+- __Neo4j Aura Agent__: [5-minute demo](https://youtu.be/rdtP73IT6tc?si=178oMxf98epOQtQa), [website](https://neo4j.com/product/aura-agent/), [blog](https://neo4j.com/blog/agentic-ai/neo4j-launches-aura-agent/) - An end-to-end platform for building intelligent agents grounded in Knowledge Graphs
+- __Agentic GraphRAG: Simplifying Retrieval Across Structured & Unstructured Data__: [15-minute presentation](https://youtu.be/CzM3cW6FdBs?si=v3WBSQiNXf6iRzzz)
+- __Intro to GraphRAG Workshop__: [80-minute workshop](https://youtu.be/J-9EbJBxcbg?si=T92YrSIDpTEnFZv1)
+- __Why Neo4j for RAG?__: [8-minute demo](https://www.youtube.com/watch?v=7kbHw7dniUc)
+
 #### Software Dev & Research
-- __Graph-ND (Knowledge in Graphs, not Documents)__: [code](https://github.com/zach-blumenfeld/graph-nd) - a new Python project for building end-to-end GraphRAG systems with a simple, intuitive API.
+- __Graph-ND (Knowledge in Graphs, not Documents)__: [code](https://github.com/zach-blumenfeld/graph-nd), [docs](https://graph-nd.readthedocs.io/en/latest/), [video walkthrough](https://youtu.be/YWoqqbSR6UI?si=e12cjEJ_UzHz77iI) - a Python package for building end-to-end GraphRAG systems with a simple, intuitive API
 - __Boosting Q&A accuracy__ with __graph DBs__ & graph neural networks (__GNNs__) + LLM fine-tuning with __G-Retriever__:
    - [NVIDIA blog](https://developer.nvidia.com/blog/boosting-qa-accuracy-with-graphrag-using-pyg-and-graph-databases/)
    - [code](https://github.com/neo4j-product-examples/neo4j-gnn-llm-example)
 
 #### Applied Examples
+- __Agentic AI for employee & HR knowledge assistance__: [code](https://github.com/neo4j-product-examples/neo4j-employee-graph) - Skills analysis, talent search, team formation, employee analytics, and related tasks
 - __Agentic AI for supply chain & bill of materials__: [code](https://github.com/neo4j-product-examples/neo4j-supplier-graph) - Supplier substitution search, country & trade dependency analytics for complex BOMs with mixed intel, parts search and comparisons, etc. End-to-end example with deployment on GCP
 - __Agentic AI for customer & retail analytics__ [dev guide](https://neo4j.com/developer/genai-ecosystem/customer-graph-agent/) & [code](https://github.com/neo4j-product-examples/graphrag-examples/tree/main/customer-graph) - leverages mixed data with GraphRAG. End-to-end example from data loading, to designing retrieval tools, and building an agent
 - __Improving customer experiences with AI & GraphRAG applications__: [dev guide](https://neo4j.com/developer/genai-ecosystem/ai-for-customer-experiences/) & [code](https://github.com/neo4j-product-examples/graphrag-customer-experience)
 - __[Hands-on AI & graph workshops](https://github.com/neo4j-product-examples/genai-workshop)__, run globally for in-person events with prospects & customers
 - __Demo application for GraphRAG patterns__: [code](https://github.com/neo4j-product-examples/graphrag-examples/tree/main/patterns-app) & [webinar recording](https://www.youtube.com/watch?v=OuyTENdRcNs)
-#### Short Videos
-  - [Build a dynamic search application with ai-agents and Neo4j](https://www.youtube.com/watch?v=wKJRvK6u5f8)
-  - [Why Neo4j for RAG?](https://www.youtube.com/watch?v=7kbHw7dniUc)
 
 ### Graph Data Science & ML
 - Graph Data Science for fraud detection: [blog](https://neo4j.com/developer-blog/exploring-fraud-detection-neo4j-graph-data-science-summary/) & [code](https://github.com/neo4j-product-examples/demo-fraud-detection-with-p2p)
