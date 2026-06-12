@@ -9,18 +9,21 @@ Off the clock, you'll find me tinkering with new projects or trying to stay youn
 
 ### AI, Agents, and Retrieval
 
+#### Software Dev & Research
+- __AIP — Agent Instruction Protocol__: [paper](https://arxiv.org/abs/2606.04781), [spec + meta skill](https://github.com/zach-blumenfeld/aip), [benchmark harness + run data](https://github.com/zach-blumenfeld/aip-skillbench) - Compiles agent skills into a typed, schema-validated **execution graph** for performance, governance and portability across procedural knowledge representations. Paper found that compiling skills to AIP raised Claude Sonnet's pass rate from 53% → 67% across 27 SkillsBench tasks.
+- __ki (knowledge-index)__: [code](https://github.com/zach-blumenfeld/knowledge-index) - An opinionated CLI for personal knowledge graphs. Point it at a folder of markdown and it builds a searchable graph in Neo4j; your agent queries the structure through `ki search` and `ki tree` instead of ad-hoc RAG.
+- __knowledge-base-wiki__ *(in progress)*: [code](https://github.com/zach-blumenfeld/llm-kb-graph) - A Claude skill that builds and maintains a Karpathy-style, self-compiling markdown knowledge base — ingesting raw sources into cross-linked wiki articles, powered by `ki` for graph-based retrieval.
+- __graph-nd (Knowledge in Graphs, not Documents)__: [code](https://github.com/zach-blumenfeld/graph-nd), [docs](https://graph-nd.readthedocs.io/en/latest/), [video walkthrough](https://youtu.be/YWoqqbSR6UI?si=e12cjEJ_UzHz77iI) - a Python package for building end-to-end GraphRAG systems with a simple, intuitive API
+- __Boosting Q&A accuracy__ with __graph DBs__ & graph neural networks (__GNNs__) + LLM fine-tuning with __G-Retriever__:
+   - [NVIDIA blog](https://developer.nvidia.com/blog/boosting-qa-accuracy-with-graphrag-using-pyg-and-graph-databases/)
+   - [code](https://github.com/neo4j-product-examples/neo4j-gnn-llm-example)
+ 
 #### Presentations & Demos
 - __Why use Knowledge Graphs for Agentic AI?__: [8-minute demo](https://youtu.be/7_uAojo6y3Q?si=PVZCrmYUe87lyh_1)
 - __Neo4j Aura Agent__: [5-minute demo](https://youtu.be/rdtP73IT6tc?si=178oMxf98epOQtQa), [website](https://neo4j.com/product/aura-agent/), [blog](https://neo4j.com/blog/agentic-ai/neo4j-launches-aura-agent/) - An end-to-end platform for building intelligent agents grounded in Knowledge Graphs
 - __Agentic GraphRAG: Simplifying Retrieval Across Structured & Unstructured Data__: [15-minute presentation](https://youtu.be/CzM3cW6FdBs?si=v3WBSQiNXf6iRzzz)
 - __Intro to GraphRAG Workshop__: [80-minute workshop](https://youtu.be/J-9EbJBxcbg?si=T92YrSIDpTEnFZv1)
 - __Why Neo4j for RAG?__: [8-minute demo](https://www.youtube.com/watch?v=7kbHw7dniUc)
-
-#### Software Dev & Research
-- __Graph-ND (Knowledge in Graphs, not Documents)__: [code](https://github.com/zach-blumenfeld/graph-nd), [docs](https://graph-nd.readthedocs.io/en/latest/), [video walkthrough](https://youtu.be/YWoqqbSR6UI?si=e12cjEJ_UzHz77iI) - a Python package for building end-to-end GraphRAG systems with a simple, intuitive API
-- __Boosting Q&A accuracy__ with __graph DBs__ & graph neural networks (__GNNs__) + LLM fine-tuning with __G-Retriever__:
-   - [NVIDIA blog](https://developer.nvidia.com/blog/boosting-qa-accuracy-with-graphrag-using-pyg-and-graph-databases/)
-   - [code](https://github.com/neo4j-product-examples/neo4j-gnn-llm-example)
 
 #### Applied Examples
 - __Agentic AI for employee & HR knowledge assistance__: [code](https://github.com/neo4j-product-examples/neo4j-employee-graph) - Skills analysis, talent search, team formation, employee analytics, and related tasks
