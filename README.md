@@ -1,12 +1,12 @@
 # Hi, I'm Zach 👋
 
-<a href="https://ai.engineer/speakers/zach-blumenfeld"><img align="right" src="assets/ai-engineer-new-york.webp" width="34%" alt="Zach speaking at AI Engineer New York"></a>
+<a href="https://ai.engineer/speakers/zach-blumenfeld"><img align="right" src="assets/ai-engineer-new-york.webp" width="26%" alt="Zach speaking at AI Engineer New York"></a>
 
 [LinkedIn](https://www.linkedin.com/in/zachblumenfeld/) · [Talks at AI Engineer](https://ai.engineer/speakers/zach-blumenfeld)
 
 **I’m working on reliable AI systems that amplify your expertise while preserving ownership and agency.**
 
-I’m an AI Research Engineer at [Neo4j](https://neo4j.com/). We help customers capture their knowledge in graphs so they can build more accurate, explainable AI.
+I’m an AI Research Engineer at [Neo4j](https://neo4j.com/). We help customers capture their knowledge in graphs so they can build more accurate, explainable AI.<br clear="right">
 
 My job has changed a few times since I joined in 2021, but a lot of it still comes down to helping developers build things with Neo4j and making sure they enjoy doing it.
 
