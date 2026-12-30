@@ -10,7 +10,7 @@ I’m an AI Research Engineer at [Neo4j](https://neo4j.com/). We help customers 
 
 My job has changed a few times since I joined in 2021, but a lot of it still comes down to helping developers build things with Neo4j and making sure they enjoy doing it.<br clear="right">
 
-My latest project, [**AIP (Agent Instruction Protocol)**](https://aipgraph.org/), aims to standardize governance and reliability for autonomous agent workflows. It lets you capture your knowledge in a procedure graph any agent can follow. The graph combines code, agent tasks and judgment calls from models like [Jev](https://typesafe.ai/). The procedure is portable like a skill, enforced like code and 100% auditable by default.
+My latest project, [**AIP (Agent Instruction Protocol)**](https://aipgraph.org/), aims to standardize governance and reliability for autonomous agent workflows. It lets you capture your knowledge in a procedure graph any agent can follow—combining code, agent tasks and judgment calls from models like [Jev](https://typesafe.ai/). The procedure is portable like a skill, enforced like code and 100% auditable by default.
 
 AIP gives individuals and teams a searchable catalog of versioned procedures, access controls and a queryable record of every run.
 
