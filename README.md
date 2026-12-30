@@ -1,17 +1,18 @@
 # Hi, I'm Zach 👋
 
-<a href="https://ai.engineer/speakers/zach-blumenfeld"><img align="right" src="assets/ai-engineer-new-york.webp" width="26%" alt="Zach speaking at AI Engineer New York"></a>
+<a href="https://ai.engineer/speakers/zach-blumenfeld"><img align="right" src="assets/ai-engineer-new-york.webp" width="40%" alt="Zach speaking at AI Engineer New York"></a>
 
 [LinkedIn](https://www.linkedin.com/in/zachblumenfeld/) · [Talks at AI Engineer](https://ai.engineer/speakers/zach-blumenfeld)
 
 **I’m working on reliable AI systems that amplify your expertise while preserving ownership and agency.**
 
-I’m an AI Research Engineer at [Neo4j](https://neo4j.com/). We help customers capture their knowledge in graphs so they can build more accurate, explainable AI.<br clear="right">
+I’m an AI Research Engineer at [Neo4j](https://neo4j.com/). We help customers capture their knowledge in graphs so they can build more accurate, explainable AI.
 
-My job has changed a few times since I joined in 2021, but a lot of it still comes down to helping developers build things with Neo4j and making sure they enjoy doing it.
+My job has changed a few times since I joined in 2021, but a lot of it still comes down to helping developers build things with Neo4j and making sure they enjoy doing it.<br clear="right">
 
-My latest project, [**AIP (Agent Instruction Protocol)**](https://aipgraph.org/), aims to standardize governance and reliability for autonomous agent workflows. It lets you capture your procedural knowledge in a graph any agent can follow - combining code, agent tasks, and judgment calls from models like [Jev](https://typesafe.ai/) into procedure steps. The procedure is portable like a skill, enforced like code, and 100% auditable by default. AIP offers comprehensive governance capabilities for individuals and teams, including procedure catalogs, version control, discovery, access controls, and run record queries.
+My latest project, [**AIP (Agent Instruction Protocol)**](https://aipgraph.org/), aims to standardize governance and reliability for autonomous agent workflows. It lets you capture your procedural knowledge in a graph any agent can follow - combining code, agent tasks, and judgment calls from models like [Jev](https://typesafe.ai/) into procedure steps. The procedure is portable like a skill, enforced like code, and 100% auditable by default.
 
+AIP gives individuals and teams a searchable catalog of versioned procedures, access controls and a queryable record of every run.
 
 ## Selected projects and research
 
@@ -80,8 +81,14 @@ I deliberately kept the [language](https://github.com/zach-blumenfeld/aip/blob/m
 
 ---
 
-Off the clock, you’ll find me tinkering with new projects or trying to stay young by lifting progressively heavier things (powerlifting). There’s nothing better than [this](https://youtube.com/shorts/7GrvCvEopgY) for resetting your mood after being overexposed to the AI hype! :)
-
-<p align="center">
-  <img src="assets/powerlifting.webp" width="220" alt="Zach deadlifting in the gym">
-</p>
+<table>
+  <tr>
+    <td width="72%" valign="middle">
+      <p>Off the clock, you’ll find me tinkering with new projects or trying to stay young by lifting progressively heavier things (powerlifting).</p>
+      <p>There’s nothing better than <a href="https://youtube.com/shorts/7GrvCvEopgY">this</a> for resetting your mood after being overexposed to the AI hype! :)</p>
+    </td>
+    <td width="28%" align="center" valign="middle">
+      <img src="assets/powerlifting.webp" width="220" alt="Zach deadlifting in the gym">
+    </td>
+  </tr>
+</table>
