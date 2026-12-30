@@ -8,7 +8,7 @@
 
 I’m an AI Research Engineer at [Neo4j](https://neo4j.com/). We help customers capture their knowledge in graphs so they can build more accurate, explainable AI.
 
-My job has changed a few times since I joined in 2021, but a lot of it still comes down to helping developers build things with Neo4j and making sure they enjoy doing it.<br clear="right">
+My job has changed a few times since I joined in 2021, but a lot of it still comes down to helping engineers build things with Neo4j and making sure they enjoy doing it.<br clear="right">
 
 My latest project, [**AIP (Agent Instruction Protocol)**](https://aipgraph.org/), aims to standardize governance and reliability for autonomous agent workflows. It lets you capture your knowledge in a procedure graph any agent can follow—combining code, agent tasks and judgment calls from models like [Jev](https://typesafe.ai/). The procedure is portable like a skill, enforced like code and 100% auditable by default.
 
@@ -39,7 +39,7 @@ You decide who can run the procedure and who can see how it works. For [the chil
 </details>
 
 <details>
-<summary><strong>How I got to AIP and what I’ve tested</strong></summary>
+<summary><strong>How I got to AIP</strong></summary>
 
 I was originally much more interested in using AI to make decisions than to generate language. So naturally, I ended up writing a domain-specific language. 🙃
 
