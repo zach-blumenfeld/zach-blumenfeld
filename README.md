@@ -10,7 +10,7 @@ I’m an AI Research Engineer at [Neo4j](https://neo4j.com/). We help customers 
 
 My job has changed a few times since I joined in 2021, but a lot of it still comes down to helping developers build things with Neo4j and making sure they enjoy doing it.
 
-My latest project, [**AIP (Agent Instruction Protocol)**](https://aipgraph.org/), aims to standardize governance and reliability for autonomous agent workflows. It lets you capture your procedural knowledge in a graph any agent can follow. The procedure is portable like a skill, enforced like code, and 100% auditable by default. Individuals and teams can use AIP’s governance tools locally or through a [shared server](https://github.com/zach-blumenfeld/aip/blob/main/docs/deploying.md#share-across-teams).
+My latest project, [**AIP (Agent Instruction Protocol)**](https://aipgraph.org/), aims to standardize governance and reliability for autonomous agent workflows. It lets you capture your procedural knowledge in a graph any agent can follow. The procedure is portable like a skill, enforced like code, and 100% auditable by default. AIP offers comprehensive governance capabilities for individuals and teams using agents.
 
 You can run the same procedure with any agent through the CLI, MCP or the SDK. AIP records every step so you can see what happened, learn, and improve over time.
 
