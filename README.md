@@ -1,4 +1,4 @@
-# Hi, I'm Zach 👋
+# Hi, I’m Zach 👋
 
 <a href="https://ai.engineer/speakers/zach-blumenfeld"><img align="right" src="assets/ai-engineer-new-york.webp" width="40%" alt="Zach speaking at AI Engineer New York"></a>
 
@@ -10,7 +10,7 @@ I’m an AI Research Engineer at [Neo4j](https://neo4j.com/). We help customers 
 
 My job has changed a few times since I joined in 2021, but a lot of it still comes down to helping developers build things with Neo4j and making sure they enjoy doing it.<br clear="right">
 
-My latest project, [**AIP (Agent Instruction Protocol)**](https://aipgraph.org/), aims to standardize governance and reliability for autonomous agent workflows. It lets you capture your knowledge in a procedure graph any agent can follow - combining code, agent tasks, and judgment calls from models like [Jev](https://typesafe.ai/). The procedure is portable like a skill, enforced like code, and 100% auditable by default.
+My latest project, [**AIP (Agent Instruction Protocol)**](https://aipgraph.org/), aims to standardize governance and reliability for autonomous agent workflows. It lets you capture your knowledge in a procedure graph any agent can follow. The graph combines code, agent tasks and judgment calls from models like [Jev](https://typesafe.ai/). The procedure is portable like a skill, enforced like code and 100% auditable by default.
 
 AIP gives individuals and teams a searchable catalog of versioned procedures, access controls and a queryable record of every run.
 
@@ -41,13 +41,13 @@ You decide who can run the procedure and who can see how it works. For [the chil
 <details>
 <summary><strong>How I got to AIP and what I’ve tested</strong></summary>
 
-I was originally much more interested in using AI to make decisions than to generate language. So naturally I ended up writing a domain-specific language. 🙃
+I was originally much more interested in using AI to make decisions than to generate language. So naturally, I ended up writing a domain-specific language. 🙃
 
 I wanted a way to govern those decisions. Even when an agent gets a decision right, how do I know it followed the rules I gave it?
 
 I started out trying to build a foundation model that could generate entire decision graphs. Turns out that’s pretty hard. Meanwhile, LLMs kept getting better at reasoning and writing code. If an LLM could write the procedure in a programming language, I could write a compiler to turn it into the very graph I’d been trying to predict.
 
-That’s how I ended up building AIP. I call the approach [Graph Programming](https://aipgraph.org/#how). You write a procedure, compile it into a graph and run it. A single procedure can mix code, tasks for an agent and judgment calls from models like [Jev](https://typesafe.ai/).
+That’s how I ended up building AIP. I call the approach [graph programming](https://aipgraph.org/#how). You write a procedure, compile it into a graph and run it. A single procedure can mix code, tasks for an agent and judgment calls from models like [Jev](https://typesafe.ai/).
 
 I deliberately kept the [language](https://github.com/zach-blumenfeld/aip/blob/main/docs/language/spec.md) small. If one branch skips a question and a later step needs the answer, the compiler can catch that. The runtime enforces the control flow and records each step so you can audit the decision.
 
