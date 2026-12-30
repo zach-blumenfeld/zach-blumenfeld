@@ -83,12 +83,12 @@ I deliberately kept the [language](https://github.com/zach-blumenfeld/aip/blob/m
 
 <table>
   <tr>
-    <td width="72%" valign="middle">
+    <td width="66%" valign="middle">
       <p>Off the clock, you’ll find me tinkering with new projects or trying to stay young by lifting progressively heavier things (powerlifting).</p>
       <p>There’s nothing better than <a href="https://youtube.com/shorts/7GrvCvEopgY">this</a> for resetting your mood after being overexposed to the AI hype! :)</p>
     </td>
-    <td width="28%" align="center" valign="middle">
-      <img src="assets/powerlifting.webp" width="220" alt="Zach deadlifting in the gym">
+    <td width="34%" align="center" valign="middle">
+      <img src="assets/powerlifting.webp" width="280" alt="Zach deadlifting in the gym">
     </td>
   </tr>
 </table>
